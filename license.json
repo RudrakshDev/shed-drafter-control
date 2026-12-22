@@ -1,6 +1,6 @@
 {
-  "enabled": true,
+  "enabled": false,
   "expires": null,
   "offlineDays": 3,
-  "message": ""
+  "message": "Test: switched off by the developer."
 }
