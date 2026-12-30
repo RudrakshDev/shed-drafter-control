@@ -1,6 +1,7 @@
 {
   "enabled": true,
   "expires": null,
-  "offlineDays": 3,
-  "message": ""
+  "offlineDays": 1,
+  "message": "",
+  "watermark": "TRIAL - UNLICENSED COPY"
 }
